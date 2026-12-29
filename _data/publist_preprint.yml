@@ -1,3 +1,11 @@
+- title: "CommunityMix: Pretraining Data Mixture through Metadata Community Detection"
+  authors: <mark>C Eggleston</mark>, <mark>O Junias/mark>, <mark>ML Pacheco</mark>
+  highlight: 0
+  link:
+    url: https://arxiv.org/abs/2612.43960
+    display: \[Pre-print\]
+  year: 2026
+
 - title: "ReRef-3D:  A Benchmark for Spatial Referring Expression-Guided 3D Object Placement"
   authors: <mark>M Martin</mark>, <mark>Y Zhang</mark>, M Palmer, <mark>ML Pacheco</mark>
   highlight: 0
